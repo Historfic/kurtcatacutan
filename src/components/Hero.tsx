@@ -24,8 +24,10 @@ export function Hero() {
           </p>
           <div className="mt-8 flex flex-wrap gap-4">
             <a
-              href="#contact"
-              className="inline-flex items-center gap-2 rounded-md bg-primary px-6 py-3 font-medium text-primary-foreground shadow-glow transition-all hover:scale-105 hover:bg-primary-glow active:scale-95"
+              href="https://calendly.com/kurtemail02/30min"
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center gap-2 rounded-md bg-[image:var(--gradient-primary)] px-6 py-3 font-medium text-white shadow-glow transition-all hover:scale-105 active:scale-95"
             >
               <Calendar size={18} /> Book a Meeting
             </a>

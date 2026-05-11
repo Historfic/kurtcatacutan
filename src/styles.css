@@ -30,34 +30,35 @@
   --color-input: var(--input);
   --color-ring: var(--ring);
   --font-sans: "Inter", system-ui, sans-serif;
-  --shadow-glow: 0 10px 40px -10px color-mix(in oklab, var(--primary) 35%, transparent);
-  --gradient-primary: linear-gradient(135deg, var(--primary), var(--primary-glow));
+  --shadow-glow: 0 10px 40px -10px color-mix(in oklab, var(--primary) 40%, transparent);
+  --gradient-primary: linear-gradient(135deg, #1DD074, #FF7CCE);
 }
 
 :root {
-  --radius: 0.75rem;
-  /* #28282B */
-  --background: oklch(0.255 0.005 286);
-  --foreground: oklch(0.97 0.005 286);
-  --card: oklch(0.295 0.006 286);
-  --card-foreground: oklch(0.97 0.005 286);
-  --popover: oklch(0.295 0.006 286);
-  --popover-foreground: oklch(0.97 0.005 286);
-  /* Green */
-  --primary: oklch(0.78 0.19 145);
-  --primary-foreground: oklch(0.2 0.02 145);
-  --primary-glow: oklch(0.88 0.20 145);
-  --secondary: oklch(0.34 0.006 286);
-  --secondary-foreground: oklch(0.97 0.005 286);
-  --muted: oklch(0.34 0.006 286);
-  --muted-foreground: oklch(0.72 0.01 286);
-  --accent: oklch(0.78 0.19 145);
-  --accent-foreground: oklch(0.2 0.02 145);
+  --radius: 0.875rem;
+  /* #F9F9F3 */
+  --background: oklch(0.978 0.008 95);
+  --foreground: oklch(0.18 0.01 280);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.18 0.01 280);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.18 0.01 280);
+  /* #1DD074 */
+  --primary: oklch(0.74 0.18 152);
+  --primary-foreground: oklch(1 0 0);
+  /* #FF7CCE */
+  --primary-glow: oklch(0.74 0.21 348);
+  --secondary: oklch(0.95 0.008 95);
+  --secondary-foreground: oklch(0.18 0.01 280);
+  --muted: oklch(0.94 0.008 95);
+  --muted-foreground: oklch(0.45 0.01 280);
+  --accent: oklch(0.74 0.18 152);
+  --accent-foreground: oklch(1 0 0);
   --destructive: oklch(0.6 0.22 25);
   --destructive-foreground: oklch(0.98 0.005 286);
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 12%);
-  --ring: oklch(0.78 0.19 145);
+  --border: oklch(0.18 0.01 280 / 10%);
+  --input: oklch(0.18 0.01 280 / 12%);
+  --ring: oklch(0.74 0.18 152);
 }
 
 @layer base {
