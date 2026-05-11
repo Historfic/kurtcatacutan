@@ -45,8 +45,10 @@ export function Navbar() {
           ))}
         </ul>
         <a
-          href="#contact"
-          className="hidden md:inline-flex items-center rounded-md bg-primary px-4 py-2 text-sm font-medium text-primary-foreground transition-transform hover:scale-105 hover:bg-primary-glow shadow-glow"
+          href="https://calendly.com/kurtemail02/30min"
+          target="_blank"
+          rel="noreferrer"
+          className="hidden md:inline-flex items-center rounded-md bg-[image:var(--gradient-primary)] px-4 py-2 text-sm font-medium text-white transition-all hover:scale-105 active:scale-95 shadow-glow"
         >
           Book a Meeting
         </a>
@@ -74,9 +76,11 @@ export function Navbar() {
             ))}
             <li>
               <a
-                href="#contact"
+                href="https://calendly.com/kurtemail02/30min"
+                target="_blank"
+                rel="noreferrer"
                 onClick={() => setOpen(false)}
-                className="inline-flex items-center rounded-md bg-primary px-4 py-2 text-sm font-medium text-primary-foreground"
+                className="inline-flex items-center rounded-md bg-[image:var(--gradient-primary)] px-4 py-2 text-sm font-medium text-white"
               >
                 Book a Meeting
               </a>
