@@ -31,34 +31,34 @@
   --color-ring: var(--ring);
   --font-sans: "Inter", system-ui, sans-serif;
   --shadow-glow: 0 10px 40px -10px color-mix(in oklab, var(--primary) 40%, transparent);
-  --gradient-primary: linear-gradient(135deg, #1DD074, #FF7CCE);
+  --gradient-primary: linear-gradient(135deg, #2D7AB8, #E8593A);
 }
 
 :root {
   --radius: 0.875rem;
-  /* #F9F9F3 */
-  --background: oklch(0.978 0.008 95);
-  --foreground: oklch(0.18 0.01 280);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.18 0.01 280);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.18 0.01 280);
-  /* #1DD074 */
-  --primary: oklch(0.74 0.18 152);
-  --primary-foreground: oklch(1 0 0);
-  /* #FF7CCE */
-  --primary-glow: oklch(0.74 0.21 348);
-  --secondary: oklch(0.95 0.008 95);
-  --secondary-foreground: oklch(0.18 0.01 280);
-  --muted: oklch(0.94 0.008 95);
-  --muted-foreground: oklch(0.45 0.01 280);
-  --accent: oklch(0.74 0.18 152);
-  --accent-foreground: oklch(1 0 0);
+  /* warm cream — inspired by notebook paper */
+  --background: oklch(0.965 0.035 95);
+  --foreground: oklch(0.22 0.04 250);
+  --card: oklch(0.99 0.012 95);
+  --card-foreground: oklch(0.22 0.04 250);
+  --popover: oklch(0.99 0.012 95);
+  --popover-foreground: oklch(0.22 0.04 250);
+  /* notebook blue #2D7AB8 */
+  --primary: oklch(0.58 0.13 240);
+  --primary-foreground: oklch(0.99 0.005 95);
+  /* warm orange #E8593A */
+  --primary-glow: oklch(0.65 0.18 35);
+  --secondary: oklch(0.93 0.04 95);
+  --secondary-foreground: oklch(0.22 0.04 250);
+  --muted: oklch(0.92 0.035 95);
+  --muted-foreground: oklch(0.42 0.03 250);
+  --accent: oklch(0.65 0.18 35);
+  --accent-foreground: oklch(0.99 0.005 95);
   --destructive: oklch(0.6 0.22 25);
   --destructive-foreground: oklch(0.98 0.005 286);
-  --border: oklch(0.18 0.01 280 / 10%);
-  --input: oklch(0.18 0.01 280 / 12%);
-  --ring: oklch(0.74 0.18 152);
+  --border: oklch(0.22 0.04 250 / 12%);
+  --input: oklch(0.22 0.04 250 / 14%);
+  --ring: oklch(0.58 0.13 240);
 }
 
 @layer base {
