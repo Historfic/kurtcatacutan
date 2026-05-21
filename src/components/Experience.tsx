@@ -3,12 +3,6 @@ import { Reveal } from "./Reveal";
 
 const experiences = [
   {
-    role: "Email Marketing",
-    company: "Far Better",
-    period: "2021 — 2026",
-    desc: "Leading email marketing initiatives — building automation sequences, segmenting lists, and managing end-to-end campaigns for local and international clients.",
-  },
-  {
     role: "Email Marketing Specialist",
     company: "Freelance / Remote",
     period: "2023 — Present",
