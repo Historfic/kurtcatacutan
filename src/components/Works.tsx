@@ -1,26 +1,41 @@
-import { ImageIcon } from "lucide-react";
 import { Reveal } from "./Reveal";
+import emailCampaignImg from "@/assets/project-email-campaign.png";
+import emailFlowsImg from "@/assets/project-email-flows.jpg";
+import presentationImg from "@/assets/project-presentation.png";
+import videoEditingMp4 from "@/assets/project-video-editing.mp4";
 
-const projects = [
+type Project = {
+  category: string;
+  name: string;
+  tools: string;
+  image?: string;
+  video?: string;
+};
+
+const projects: Project[] = [
   {
     category: "Email Marketing",
     name: "Email Campaigns",
     tools: "Canva, Klaviyo, Schemecolor",
+    image: emailCampaignImg,
   },
   {
     category: "Email Marketing",
     name: "Email Flows",
     tools: "Canva, Klaviyo, Schemecolor",
+    image: emailFlowsImg,
   },
   {
     category: "Design",
     name: "Presentation Design",
     tools: "Canva, Schemecolor",
+    image: presentationImg,
   },
   {
     category: "Video",
     name: "Video Editing",
     tools: "Capcut, Pixabay",
+    video: videoEditingMp4,
   },
 ];
 
@@ -43,12 +58,24 @@ export function Works() {
           {projects.map((project, i) => (
             <Reveal key={project.name} delay={i * 80}>
               <div className="group rounded-2xl border border-border bg-card overflow-hidden transition-all hover:-translate-y-1 hover:shadow-glow">
-                {/* Image placeholder */}
-                <div className="aspect-[16/10] bg-muted flex items-center justify-center border-b border-border">
-                  <div className="flex flex-col items-center gap-2 text-muted-foreground">
-                    <ImageIcon size={32} strokeWidth={1.5} />
-                    <span className="text-xs">Image placeholder</span>
-                  </div>
+                <div className="aspect-[16/10] bg-muted overflow-hidden border-b border-border">
+                  {project.video ? (
+                    <video
+                      src={project.video}
+                      className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                      autoPlay
+                      muted
+                      loop
+                      playsInline
+                    />
+                  ) : (
+                    <img
+                      src={project.image}
+                      alt={project.name}
+                      className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                      loading="lazy"
+                    />
+                  )}
                 </div>
 
                 <div className="p-5">
@@ -66,4 +93,3 @@ export function Works() {
     </section>
   );
 }
-
