@@ -3,34 +3,24 @@ import { Reveal } from "./Reveal";
 
 const projects = [
   {
-    category: "AI Agent",
-    name: "Claude Code YouTube Analyzer",
-    tools: "Claude Code, Python, YouTube Data API v3, Gmail API, Google OAuth 2.0, matplotlib, python-pptx, pandas, youtube-transcript-api",
+    category: "Email Marketing",
+    name: "Email Campaigns",
+    tools: "Canva, Klaviyo, Schemecolor",
   },
   {
-    category: "Web Development",
-    name: "Claude Code Landing Proposal Generator Page",
-    tools: "Claude Code, HTML5, CSS3, Vanilla JavaScript",
+    category: "Email Marketing",
+    name: "Email Flows",
+    tools: "Canva, Klaviyo, Schemecolor",
   },
   {
-    category: "Automation",
-    name: "AI Content Repurposing Automation",
-    tools: "Zapier, OpenAI, Airtable, GHL, Google Drive",
+    category: "Design",
+    name: "Presentation Design",
+    tools: "Canva, Schemecolor",
   },
   {
-    category: "AI Voice",
-    name: "AI Voice Receptionist for Inbound Calls",
-    tools: "Make, Vapi, Zapier, Gmail, OpenAI",
-  },
-  {
-    category: "AI Voice",
-    name: "AI Voice Cold Calling",
-    tools: "Make, Vapi, Excel, Sales Calls, Marketing Campaign",
-  },
-  {
-    category: "Automation",
-    name: "Facebook Caption Generator",
-    tools: "Make, Social Media Management, Marketing Campaign, API Integration",
+    category: "Video",
+    name: "Video Editing",
+    tools: "Capcut, Pixabay",
   },
 ];
 
