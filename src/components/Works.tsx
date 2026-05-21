@@ -1,55 +1,36 @@
-import { ArrowUpRight } from "lucide-react";
+import { Sparkles } from "lucide-react";
 import { Reveal } from "./Reveal";
-
-// TODO: Replace with the actual Google Slides deck URL once provided.
-const PROJECTS_DECK_URL = "https://docs.google.com/presentation/d/your-deck-id/edit";
-
-const works = [
-  { tag: "Email Automation", title: "SaaS Welcome Sequence", desc: "5-email onboarding flow that lifted trial-to-paid conversion by 31%." },
-  { tag: "Campaign", title: "Black Friday eCom Push", desc: "Multi-touch BFCM campaign generating $128K in 5 days for a DTC brand." },
-  { tag: "Landing Page", title: "Coaching Lead Magnet", desc: "Long-form opt-in page converting cold traffic at 24% to email list." },
-  { tag: "Video Editing", title: "YouTube Channel Edits", desc: "Edited 40+ long-form videos averaging 60%+ audience retention." },
-  { tag: "Segmentation", title: "Klaviyo Re-Segment", desc: "Rebuilt segmentation for an 80K list — open rates up from 14% to 38%." },
-  { tag: "Reporting", title: "Looker Studio Dashboard", desc: "Custom Klaviyo + Shopify dashboard tracking revenue per recipient." },
-  { tag: "Video Ads", title: "Short-Form Ad Pack", desc: "Hook-driven UGC-style edits for Meta Ads — 2.4x CTR vs. control." },
-  { tag: "Automation", title: "Win-Back Flow", desc: "Re-engagement series recovering 12% of dormant subscribers." },
-];
 
 export function Works() {
   return (
     <section id="works" className="py-24 lg:py-32">
-      <div className="max-w-7xl mx-auto px-6 lg:px-10">
+      <div className="max-w-5xl mx-auto px-6 lg:px-10">
         <Reveal>
-          <div className="text-center mb-16">
+          <div className="text-center">
             <h2 className="text-3xl md:text-5xl font-bold">
               Previous <span className="text-gradient-primary">Works</span>
             </h2>
-            <p className="mt-4 text-muted-foreground">A snapshot of recent projects and campaigns.</p>
+            <p className="mt-4 text-muted-foreground">A curated case-study deck is on the way.</p>
           </div>
         </Reveal>
-        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
-          {works.map((w, i) => (
-            <Reveal key={w.title} delay={i * 60}>
-              <a
-                href={PROJECTS_DECK_URL}
-                target="_blank"
-                rel="noreferrer"
-                className="group block h-full rounded-2xl border border-border bg-card overflow-hidden transition-all duration-300 hover:border-primary/60 hover:-translate-y-2 hover:shadow-glow hover:scale-[1.02]"
-              >
-                <div className="aspect-[4/3] bg-[image:var(--gradient-primary)] opacity-90 relative flex items-end p-4">
-                  <span className="text-xs font-medium bg-background/80 backdrop-blur px-3 py-1 rounded-full text-foreground border border-border">
-                    {w.tag}
-                  </span>
-                  <ArrowUpRight className="absolute top-4 right-4 text-white group-hover:rotate-45 transition-transform duration-300" size={22} />
-                </div>
-                <div className="p-5">
-                  <h3 className="font-semibold mb-1 group-hover:text-primary transition-colors">{w.title}</h3>
-                  <p className="text-sm text-muted-foreground leading-relaxed">{w.desc}</p>
-                </div>
-              </a>
-            </Reveal>
-          ))}
-        </div>
+        <Reveal delay={120}>
+          <div className="mt-12 rounded-3xl border border-border bg-card p-10 md:p-14 text-center shadow-glow">
+            <div className="mx-auto h-14 w-14 rounded-2xl bg-[image:var(--gradient-primary)] flex items-center justify-center text-primary-foreground">
+              <Sparkles size={26} />
+            </div>
+            <h3 className="mt-6 text-2xl md:text-3xl font-semibold">Case studies coming soon</h3>
+            <p className="mt-3 text-muted-foreground max-w-xl mx-auto">
+              I'm putting together a deck of recent campaigns, automations, and edits. In the meantime,
+              reach out and I'll share relevant samples for your use case.
+            </p>
+            <a
+              href="#contact"
+              className="inline-flex mt-8 items-center justify-center rounded-full px-6 py-3 text-sm font-medium bg-[image:var(--gradient-primary)] text-primary-foreground hover:opacity-90 transition-opacity"
+            >
+              Request samples
+            </a>
+          </div>
+        </Reveal>
       </div>
     </section>
   );
