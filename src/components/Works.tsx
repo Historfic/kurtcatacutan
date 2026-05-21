@@ -34,7 +34,7 @@ export function Works() {
               My <span className="text-gradient-primary">Projects</span>
             </h2>
             <p className="mt-4 text-muted-foreground max-w-xl mx-auto">
-              A selection of recent builds spanning AI agents, automation, web dev, and voice systems.
+              Recent work across email marketing, presentation design, and video editing.
             </p>
           </div>
         </Reveal>
