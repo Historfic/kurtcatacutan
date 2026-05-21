@@ -27,13 +27,13 @@ export function Hero() {
               href="https://calendly.com/kurtemail02/30min"
               target="_blank"
               rel="noreferrer"
-              className="inline-flex items-center gap-2 rounded-md bg-[image:var(--gradient-primary)] px-6 py-3 font-medium text-white shadow-glow transition-all hover:scale-105 active:scale-95"
+              className="inline-flex items-center gap-2 rounded-md bg-accent px-6 py-3 font-medium text-accent-foreground shadow-glow transition-all hover:scale-105 active:scale-95"
             >
               <Calendar size={18} /> Book a Meeting
             </a>
             <a
               href="#works"
-              className="inline-flex items-center gap-2 rounded-md border border-border bg-card/50 px-6 py-3 font-medium text-foreground transition-all hover:scale-105 hover:border-primary hover:text-primary"
+              className="inline-flex items-center gap-2 rounded-md bg-primary px-6 py-3 font-medium text-primary-foreground shadow-glow transition-all hover:scale-105 active:scale-95"
             >
               <Mail size={18} /> View My Work
             </a>
