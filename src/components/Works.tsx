@@ -8,7 +8,7 @@ export function Works() {
         <Reveal>
           <div className="text-center">
             <h2 className="text-3xl md:text-5xl font-bold">
-              Previous <span className="text-gradient-primary">Works</span>
+              My <span className="text-gradient-primary">Projects</span>
             </h2>
             <p className="mt-4 text-muted-foreground">A curated case-study deck is on the way.</p>
           </div>
