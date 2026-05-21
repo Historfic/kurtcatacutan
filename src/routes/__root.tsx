@@ -72,14 +72,18 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Lovable App" },
-      { name: "description", content: "Lovable Generated Project" },
+      { title: "DhaxKurt-Portfolio" },
+      { name: "description", content: "A professional single-page portfolio website for an Email Marketing & Video Editor Specialist." },
       { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Lovable App" },
-      { property: "og:description", content: "Lovable Generated Project" },
+      { property: "og:title", content: "DhaxKurt-Portfolio" },
+      { property: "og:description", content: "A professional single-page portfolio website for an Email Marketing & Video Editor Specialist." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
       { name: "twitter:site", content: "@Lovable" },
+      { name: "twitter:title", content: "DhaxKurt-Portfolio" },
+      { name: "twitter:description", content: "A professional single-page portfolio website for an Email Marketing & Video Editor Specialist." },
+      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/037157bd-0835-4392-9f0e-2221f9fc2db8/id-preview-1520f0c2--625f7de7-6a15-415f-8405-af00e1b9af6a.lovable.app-1779333009463.png" },
+      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/037157bd-0835-4392-9f0e-2221f9fc2db8/id-preview-1520f0c2--625f7de7-6a15-415f-8405-af00e1b9af6a.lovable.app-1779333009463.png" },
     ],
     links: [
       {
