@@ -1,6 +1,7 @@
 import { Reveal } from "./Reveal";
 import emailCampaignImg from "@/assets/project-email-campaign.png";
 import emailFlowsImg from "@/assets/project-email-flows.jpg";
+import emailBaseImg from "@/assets/project-email-base.png";
 import presentationImg from "@/assets/project-presentation.png";
 import videoEditingMp4 from "@/assets/project-video-editing.mp4";
 
@@ -8,6 +9,7 @@ type Project = {
   category: string;
   name: string;
   tools: string;
+  href: string;
   image?: string;
   video?: string;
 };
@@ -18,24 +20,35 @@ const projects: Project[] = [
     name: "Email Campaigns",
     tools: "Canva, Klaviyo, Schemecolor",
     image: emailCampaignImg,
+    href: "https://drive.google.com/drive/folders/1EjEc2ETFPqTjnyF7TZ8J7iwOCkpEpEF8?usp=sharing",
   },
   {
     category: "Email Marketing",
     name: "Email Flows",
     tools: "Canva, Klaviyo, Schemecolor",
     image: emailFlowsImg,
+    href: "https://drive.google.com/drive/folders/1IrA1OI2i_V0mczXFPBEzBAAhgQwsCjZK?usp=sharing",
+  },
+  {
+    category: "Email Marketing",
+    name: "Email Project Base",
+    tools: "Canva, Klaviyo, Schemecolor",
+    image: emailBaseImg,
+    href: "https://drive.google.com/drive/folders/1TlxywSyr4IIr6NyYW5hWp2JR0YX6MT5i?usp=sharing",
   },
   {
     category: "Design",
     name: "Presentation Design",
     tools: "Canva, Schemecolor",
     image: presentationImg,
+    href: "https://drive.google.com/drive/folders/1nYGymOO3vE7s29ciCGy3brpAs0ULbIon?usp=sharing",
   },
   {
     category: "Video",
     name: "Video Editing",
     tools: "Capcut, Pixabay",
     video: videoEditingMp4,
+    href: "https://drive.google.com/drive/folders/1vrKQXuS3Ek9HJNPMx_J7N5sU1-6Ytk9L?usp=sharing",
   },
 ];
 
@@ -57,7 +70,12 @@ export function Works() {
         <div className="mt-14 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {projects.map((project, i) => (
             <Reveal key={project.name} delay={i * 80}>
-              <div className="group rounded-2xl border border-border bg-card overflow-hidden transition-all hover:-translate-y-1 hover:shadow-glow">
+              <a
+                href={project.href}
+                target="_blank"
+                rel="noreferrer"
+                className="group block rounded-2xl border border-border bg-card overflow-hidden transition-all hover:-translate-y-1 hover:shadow-glow"
+              >
                 <div className="aspect-[16/10] bg-muted overflow-hidden border-b border-border">
                   {project.video ? (
                     <video
@@ -85,7 +103,7 @@ export function Works() {
                   <h3 className="mt-3 text-lg font-semibold leading-snug">{project.name}</h3>
                   <p className="mt-2 text-sm text-muted-foreground leading-relaxed">{project.tools}</p>
                 </div>
-              </div>
+              </a>
             </Reveal>
           ))}
         </div>
