@@ -5,25 +5,25 @@ const experiences = [
   {
     role: "Email Marketing Specialist",
     company: "Freelance / Remote",
-    period: "2023 — Present",
+    period: "2025 - Present",
     desc: "Designing automation sequences, segmenting lists, and managing end-to-end campaigns for SaaS, eCommerce, and coaching brands across the US, AU and EU.",
   },
   {
     role: "Email Marketing & Video Editor",
     company: "Agency Client Work",
-    period: "2021 — 2023",
+    period: "2024 - 2025",
     desc: "Built nurture flows, edited short-form video ads, and ran reporting dashboards that lifted client open rates by 35% and CTR by 22% on average.",
   },
   {
     role: "Email Marketing Assistant",
     company: "OnlineJobs.ph Clients",
-    period: "2020 — 2021",
+    period: "2023 - 2024",
     desc: "Managed Mailchimp, Klaviyo and ActiveCampaign accounts — list hygiene, broadcasts, A/B testing, and weekly performance reporting.",
   },
   {
     role: "Video Editor (Freelance)",
     company: "Various Creators",
-    period: "2019 — 2020",
+    period: "2022 - 2023",
     desc: "Edited long-form and short-form content for YouTube creators and small businesses, focusing on retention and storytelling.",
   },
 ];
