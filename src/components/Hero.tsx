@@ -40,15 +40,15 @@ export function Hero() {
           </div>
           <div className="mt-10 flex gap-8 text-sm">
             <div>
-              <div className="text-2xl font-bold text-primary">5+</div>
+              <div className="text-2xl font-bold text-primary">3+</div>
               <div className="text-muted-foreground">Years Exp.</div>
             </div>
             <div>
-              <div className="text-2xl font-bold text-primary">50+</div>
+              <div className="text-2xl font-bold text-primary">20+</div>
               <div className="text-muted-foreground">Projects</div>
             </div>
             <div>
-              <div className="text-2xl font-bold text-primary">20+</div>
+              <div className="text-2xl font-bold text-primary">10+</div>
               <div className="text-muted-foreground">Happy Clients</div>
             </div>
           </div>
