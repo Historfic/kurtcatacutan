@@ -20,7 +20,7 @@ export function Hero() {
           </h1>
           <p className="mt-6 text-lg text-muted-foreground max-w-xl">
             I help brands grow with high-converting email campaigns, smart automations,
-            and engaging video content. 5+ years turning lists and pixels into revenue.
+            and engaging video content. 3+ years turning lists and pixels into revenue.
           </p>
           <div className="mt-8 flex flex-wrap gap-4">
             <a
