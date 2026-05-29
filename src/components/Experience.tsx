@@ -37,7 +37,7 @@ export function Experience() {
             <h2 className="text-3xl md:text-5xl font-bold">
               Work <span className="text-gradient-primary">Experience</span>
             </h2>
-            <p className="mt-4 text-muted-foreground">5+ years of building campaigns and content that convert.</p>
+            <p className="mt-4 text-muted-foreground">3+ years of building campaigns and content that convert.</p>
           </div>
         </Reveal>
         <div className="relative">
