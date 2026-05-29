@@ -3,7 +3,7 @@ import { Link } from "@tanstack/react-router";
 import { Menu, X } from "lucide-react";
 
 const links = [
-  { href: "#home", label: "Home" },
+  { href: "#home", label: "Hero" },
   { href: "#services", label: "Services" },
   { href: "#experience", label: "Experience" },
   { href: "#works", label: "Projects" },
